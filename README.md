@@ -220,3 +220,16 @@ It combines modular programming, OOP principles, custom exception handling, pers
 **Ganavi S M**
 
 GitHub: https://github.com/ganavisinmaglar24-code
+## Project Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Product Management
+![Product Management](screenshots/product-management.png)
+
+### Error Handling
+![Error Handling](screenshots/error-handling.png)
+
+### Automated Testing
+![Test Results](screenshots/test-results.png)
