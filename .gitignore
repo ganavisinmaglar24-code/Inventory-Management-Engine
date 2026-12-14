@@ -1,0 +1,17 @@
+
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Pytest files
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# VS Code settings
+.vscode/
